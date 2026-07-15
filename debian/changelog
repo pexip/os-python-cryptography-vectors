@@ -1,3 +1,26 @@
+python-cryptography-vectors (49.0.0-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Andrey Rakhmatullin <wrar@debian.org>  Wed, 15 Jul 2026 14:27:08 +0500
+
+python-cryptography-vectors (49.0.0-1~exp1) experimental; urgency=medium
+
+  * Upload to experimental.
+  * New upstream release.
+  * Convert d/watch to version 5.
+  * Add X-Style: black and reformat.
+  * Drop the build system patch, replace B-D: flit with python3-uv-build.
+  * Switch to debhelper compat level 14.
+
+ -- Andrey Rakhmatullin <wrar@debian.org>  Tue, 23 Jun 2026 22:59:45 +0500
+
+python-cryptography-vectors (47.0.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Andrey Rakhmatullin <wrar@debian.org>  Sat, 25 Apr 2026 21:53:56 +0500
+
 python-cryptography-vectors (46.0.7-1) unstable; urgency=medium
 
   * New upstream release.
