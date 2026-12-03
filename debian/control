@@ -23,7 +23,7 @@ XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 Package: python3-cryptography-vectors
 Architecture: all
 Breaks:
- python3-cryptography (<< 49.0.0~),
+# python3-cryptography (<< 49.0.0~),
  python3-cryptography (>= 49.0.1~),
 Description: Test vectors for python-cryptography
  The test vectors for the cryptography library are rather large; thus, they are
