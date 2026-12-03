@@ -10,22 +10,21 @@ Testsuite: autopkgtest-pkg-python
 Build-Depends:
  debhelper-compat (= 13),
  dh-sequence-python3,
- flit,
- python3-all,
  pybuild-plugin-pyproject,
+ python3-all,
+# python3-uv-build,
+ flit,
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-cryptography-vectors
 Vcs-Git: https://salsa.debian.org/python-team/packages/python-cryptography-vectors.git
 Homepage: https://cryptography.io/
+X-Style: black
 XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-cryptography-vectors
 Architecture: all
-Depends:
- ${misc:Depends},
- ${python3:Depends},
 Breaks:
- python3-cryptography (<< 46.0.7~),
- python3-cryptography (>= 46.0.8~),
+ python3-cryptography (<< 49.0.0~),
+ python3-cryptography (>= 49.0.1~),
 Description: Test vectors for python-cryptography
  The test vectors for the cryptography library are rather large; thus, they are
  broken out into their own package so that users who do not need to run the

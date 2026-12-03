@@ -1,3 +1,6 @@
-version=4
-opts=uversionmangle=s/(rc|a|b|c)/~$1/,filenamemangle=s/_/-/ \
-https://pypi.debian.net/cryptography-vectors/cryptography_vectors-(.+)\.(?:zip|tgz|tbz|txz|(?:tar\.(?:gz|bz2|xz)))
+Version: 5
+
+Source: https://pypi.debian.net/cryptography_vectors/
+Matching-Pattern: cryptography_vectors-(.+)\.(?:zip|tgz|tbz|txz|(?:tar\.(?:gz|bz2|xz)))
+Filename-Mangle: s/_/-/
+Uversion-Mangle: s/(rc|a|b|c)/~$1/
