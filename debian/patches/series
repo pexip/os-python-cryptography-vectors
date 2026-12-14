@@ -1,1 +1,3 @@
 vectors-build-backend-flit_core_patch.patch
+upstream-ml-dsa-44-ed25519-composite-vectors.patch
+upstream-ssh-mldsa44-ed25519.patch
